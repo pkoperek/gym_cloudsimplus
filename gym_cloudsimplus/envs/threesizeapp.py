@@ -60,7 +60,6 @@ class ThreeSizeAppEnv(gym.Env):
             'JOBS': kwargs.get('jobs_as_json', '[]'),
             'SIMULATION_SPEEDUP': kwargs.get('simulation_speedup', '1.0'),
             'SPLIT_LARGE_JOBS': kwargs.get('split_large_jobs', 'false'),
-            'AGGREGATED_ACTIONS': kwargs.get('aggregated_actions', 'false'),
         }
 
         if 'queue_wait_penalty' in kwargs:
